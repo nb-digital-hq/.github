@@ -4,7 +4,7 @@
 
 An independent, local-first, open-source ecosystem for everyday digital life. No mandatory accounts, no telemetry, and no paywalls for local features.
 
-[Explore and download the apps](https://nbdigitallabs.lat) · [Join Discord](https://discord.gg/xWCjz3C6nf) · [Support NB Digital on Ko-fi](https://ko-fi.com/nbdigitallabs)
+[Official website & downloads](https://nbdigitallabs.lat) · [Discord](https://discord.gg/xWCjz3C6nf) · [Reddit](https://www.reddit.com/r/NBDigital/) · [Support on Ko-fi](https://ko-fi.com/nbdigitallabs)
 
 ## Available applications
 
@@ -29,4 +29,10 @@ Three further product families are planned, each with desktop and mobile edition
 
 Try an application, share your experience, report issues or contribute to its repository. Voluntary financial support helps fund maintenance, development tools, testing hardware, mobile store publication and the maintainer's work. Contributions are never required to use local features.
 
-[Join Discord](https://discord.gg/xWCjz3C6nf) · [Support on Ko-fi](https://ko-fi.com/nbdigitallabs) · [Official website](https://nbdigitallabs.lat)
+## Official links
+
+- **Website & downloads:** [nbdigitallabs.lat](https://nbdigitallabs.lat)
+- **Community:** [Discord](https://discord.gg/xWCjz3C6nf) · [Reddit (r/NBDigital)](https://www.reddit.com/r/NBDigital/)
+- **Social:** [Instagram](https://www.instagram.com/nb_digital_labs/) · [Facebook](https://www.facebook.com/1528563403671574) · [TikTok](https://www.tiktok.com/@nb_digital_labs)
+- **Code & support:** [GitHub](https://github.com/nb-digital-hq) · [Ko-fi](https://ko-fi.com/nbdigitallabs)
+- **Direct contact:** [WhatsApp](https://wa.me/nb_digital_sas) · [nbdigitalsas@gmail.com](mailto:nbdigitalsas@gmail.com)
