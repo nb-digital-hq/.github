@@ -1,0 +1,57 @@
+name: Network leak report
+description: The application contacted a network host without your explicit consent
+labels: ["privacy", "network-leak"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        NB Digital applications promise that **nothing leaves the device without explicit consent**.
+        A connection that bypasses that consent is treated as a critical defect.
+
+        If the leak can be exploited by a third party, report it privately through the [security policy](https://github.com/nb-digital-hq/.github/blob/main/SECURITY.md).
+
+  - type: input
+    id: host
+    attributes:
+      label: Destination host and port
+      placeholder: "example.org:443"
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: What you were doing
+      description: The action in the application immediately before the connection.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: switch
+    attributes:
+      label: State of offline mode or network consent
+      options:
+        - Offline (no connection should happen at all)
+        - Online, but this host or purpose was never authorised
+        - Authorised, but the data sent exceeded what was described
+        - I do not know
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: >
+        Output of a tool such as `ss -tp`, OpenSnitch, Wireshark or a firewall log. Remove personal data first.
+      render: text
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Application and version
+      placeholder: "NB Sound 1.0.0"
+    validations:
+      required: true

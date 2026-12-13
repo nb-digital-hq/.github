@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/nb-digital-hq/.github/blob/main/SECURITY.md
+    about: "Do not open a public issue. Use private vulnerability reporting, or email nbdigitalsas@gmail.com with the subject prefix [<Application name>][Seguridad]."
+  - name: Ask a question on Discord
+    url: https://discord.gg/xWCjz3C6nf
+    about: Questions and conversation with the community.

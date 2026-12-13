@@ -1,0 +1,54 @@
+name: Feature request
+description: Propose a change in functionality, architecture or process
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Proposals are discussed **before** they are implemented. See the [governance](https://github.com/nb-digital-hq/.github/blob/main/GOVERNANCE.md) decision levels.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: >
+        Describe the user's problem, not the solution. If the problem cannot be described without naming the
+        solution, the solution is probably not justified yet.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other ways to solve it and why this one is better.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: level
+    attributes:
+      label: Estimated decision level
+      options:
+        - Operational (resolved in a pull request)
+        - Significant (proposal issue and pull request)
+        - Structural (requires a written decision record)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: principles
+    attributes:
+      label: Principles
+      options:
+        - label: It introduces no telemetry, advertising or data transfer without explicit consent
+          required: true
+        - label: It keeps the user's data on their own devices
+          required: true
