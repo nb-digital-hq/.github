@@ -11,7 +11,7 @@ No mandatory accounts, no telemetry and no paywalls for local features.
 
 [Website & downloads](https://nbdigitallabs.lat) · [Discord](https://discord.gg/xWCjz3C6nf) · [Reddit](https://www.reddit.com/r/NBDigital/) · [Ko-fi](https://ko-fi.com/nbdigitallabs)
 
-![Applications](https://img.shields.io/badge/applications-8-2f2f2f?style=flat-square) ![Version](https://img.shields.io/badge/version-1.0.0-2f2f2f?style=flat-square) ![License](https://img.shields.io/badge/license-Apache%202.0-2f2f2f?style=flat-square) ![Languages](https://img.shields.io/badge/languages-English%20%C2%B7%20Espa%C3%B1ol%20%C2%B7%20Portugu%C3%AAs-2f2f2f?style=flat-square)
+![Applications](https://img.shields.io/badge/applications-8-2f2f2f?style=flat-square) ![Version](https://img.shields.io/badge/version-1.x-2f2f2f?style=flat-square) ![License](https://img.shields.io/badge/license-Apache%202.0-2f2f2f?style=flat-square) ![Languages](https://img.shields.io/badge/languages-English%20%C2%B7%20Espa%C3%B1ol%20%C2%B7%20Portugu%C3%AAs-2f2f2f?style=flat-square)
 
 </div>
 
@@ -52,7 +52,7 @@ Four product families, each with a desktop and a mobile edition. Every edition i
 
 ### NB Sound
 
-**Your music, your rules.** Personal music library with a private DJ, karaoke, mashups and synchronized lyrics.
+**Your music, your rules.** Personal music library with a private DJ, radio stations, a sound studio, a virtual concert, karaoke, chords and scores, mashups and synchronized lyrics.
 
 [Desktop](https://github.com/nb-digital-hq/nb-sound) · [Mobile](https://github.com/nb-digital-hq/nb-sound-mobile) · [Latest desktop release](https://github.com/nb-digital-hq/nb-sound/releases/latest) · [Latest mobile release](https://github.com/nb-digital-hq/nb-sound-mobile/releases/latest)
 
