@@ -73,7 +73,7 @@ Four product families, each with a desktop and a mobile edition. Every edition i
 
 ### NB Books
 
-**Read, study and listen.** Books, comics and PDF in one library, with study tools, annotations, audiobooks and on-device AI.
+**Read, study and listen.** Books, comics and PDF in one library, with audiobooks read by an on-screen narrator, a wooden bookcase, daily study, your year in books and on-device AI.
 
 [Desktop](https://github.com/nb-digital-hq/nb-books) · [Mobile](https://github.com/nb-digital-hq/nb-books-mobile) · [Latest desktop release](https://github.com/nb-digital-hq/nb-books/releases/latest) · [Latest mobile release](https://github.com/nb-digital-hq/nb-books-mobile/releases/latest)
 
