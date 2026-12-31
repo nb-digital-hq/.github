@@ -94,7 +94,7 @@ Four product families, each with a desktop and a mobile edition. Every edition i
 
 ### NB SelfCare
 
-**Everyday well-being.** Nutrition, fasting, exercise, habits and a personal medical folder, all kept on your devices.
+**Everyday well-being.** Nutrition, fasting, habits and a personal medical folder, workouts guided by an animated figure, a calm room to breathe and your year of care, all kept on your devices.
 
 [Desktop](https://github.com/nb-digital-hq/nb-selfcare) · [Mobile](https://github.com/nb-digital-hq/nb-selfcare-mobile) · [Latest desktop release](https://github.com/nb-digital-hq/nb-selfcare/releases/latest) · [Latest mobile release](https://github.com/nb-digital-hq/nb-selfcare-mobile/releases/latest)
 
