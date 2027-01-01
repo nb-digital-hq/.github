@@ -11,18 +11,18 @@ No mandatory accounts, no telemetry and no paywalls for local features.
 
 [Website & downloads](https://nbdigitallabs.lat) · [Discord](https://discord.gg/xWCjz3C6nf) · [Reddit](https://www.reddit.com/r/NBDigital/) · [Ko-fi](https://ko-fi.com/nbdigitallabs)
 
-![Applications](https://img.shields.io/badge/applications-8-2f2f2f?style=flat-square) ![Version](https://img.shields.io/badge/version-1.x-2f2f2f?style=flat-square) ![License](https://img.shields.io/badge/license-Apache%202.0-2f2f2f?style=flat-square) ![Languages](https://img.shields.io/badge/languages-English%20%C2%B7%20Espa%C3%B1ol%20%C2%B7%20Portugu%C3%AAs-2f2f2f?style=flat-square)
+![Applications](https://img.shields.io/badge/applications-10-2f2f2f?style=flat-square) ![Version](https://img.shields.io/badge/version-1.x-2f2f2f?style=flat-square) ![License](https://img.shields.io/badge/license-Apache%202.0-2f2f2f?style=flat-square) ![Languages](https://img.shields.io/badge/languages-English%20%C2%B7%20Espa%C3%B1ol%20%C2%B7%20Portugu%C3%AAs-2f2f2f?style=flat-square)
 
 </div>
 
 ## Applications
 
-Four product families, each with a desktop and a mobile edition. Every edition is available in English, Spanish and Portuguese, ships with 100 themes and syncs directly between your own devices, with no cloud required.
+Five product families, each with a desktop and a mobile edition. Every edition is available in English, Spanish and Portuguese, ships with 100 themes and syncs directly between your own devices, with no cloud required.
 
 | Edition | Platforms |
 | --- | --- |
 | Desktop | Linux, Windows, macOS |
-| Mobile | Android (APK) · iOS as an unsigned IPA for NB Sound, NB Books and NB SelfCare |
+| Mobile | Android (APK) · iOS as an unsigned IPA for NB Sound, NB Books, NB SelfCare and NB Capital |
 
 <table>
 <tr>
@@ -108,6 +108,27 @@ Four product families, each with a desktop and a mobile edition. Every edition i
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="72" valign="top"><img src="assets/capital.svg" width="56" alt=""></td>
+<td valign="top">
+
+### NB Capital
+
+**Your money, in order.** Accounts, goals, debts and loans to others, a line that shows where your money is going, and a counter for your small business, without ever connecting to your bank.
+
+[Desktop](https://github.com/nb-digital-hq/nb-capital) · [Mobile](https://github.com/nb-digital-hq/nb-capital-mobile) · [Latest desktop release](https://github.com/nb-digital-hq/nb-capital/releases/latest) · [Latest mobile release](https://github.com/nb-digital-hq/nb-capital-mobile/releases/latest)
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<a href="https://github.com/nb-digital-hq/nb-capital"><img src="https://raw.githubusercontent.com/nb-digital-hq/nb-capital/main/docs/assets/screenshots/dashboard.webp" alt="NB Capital on desktop" height="260"></a>
+<a href="https://github.com/nb-digital-hq/nb-capital-mobile"><img src="https://raw.githubusercontent.com/nb-digital-hq/nb-capital-mobile/main/docs/assets/screenshots/today.webp" alt="NB Capital on mobile" height="260"></a>
+</td>
+</tr>
+</table>
+
 ## Principles
 
 - **Data sovereignty.** Your data lives on your devices. Network services are optional and require explicit consent.
@@ -119,9 +140,8 @@ Four product families, each with a desktop and a mobile edition. Every edition i
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="assets/capital.svg" width="48" alt=""><br><b>NB Capital</b><br>Personal finance</td>
-<td align="center" width="33%"><img src="assets/vault.svg" width="48" alt=""><br><b>NB Vault</b><br>Documents and personal archives</td>
-<td align="center" width="33%"><img src="assets/memory.svg" width="48" alt=""><br><b>NB Memory</b><br>Photos and memories</td>
+<td align="center" width="50%"><img src="assets/vault.svg" width="48" alt=""><br><b>NB Vault</b><br>Documents and personal archives</td>
+<td align="center" width="50%"><img src="assets/memory.svg" width="48" alt=""><br><b>NB Memory</b><br>Photos and memories</td>
 </tr>
 </table>
 
